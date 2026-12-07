@@ -76,13 +76,13 @@ streamlit run app.py
 
 ## 🌐 Live Demo
 
-👉 (Add your Streamlit link here)
+👉 https://loan-prediction-ml-2026.streamlit.app/
 
 ---
 
 ## 💻 GitHub Repository
 
-👉 (Add your GitHub repo link here)
+👉 https://github.com/vrittigoel02/loan-prediction-ml
 
 ---
 
